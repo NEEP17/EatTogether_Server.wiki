@@ -27,6 +27,7 @@
 * count : 참여 인원 수
 
 ## Response Body
+👍 success
     {
         "status" : 200,
         "success" : true,
