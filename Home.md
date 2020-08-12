@@ -1,5 +1,5 @@
 <table border="1">
-  <tr font="bold">
+  <tr>
     <th>메소드</th>
     <th>경로</th>
     <th>설명</th>
@@ -13,17 +13,23 @@
 
 ## Request Header
 
-***
 
-{
-    "Content-Type" : "application/json"
-}
+    {
+        "Content-Type" : "application/json"> 
+    }
 
 ## Request body
 
-***
+    {
+        "count" : 8
+    }
 
-{
-    "check_name" : "test",
-    "flag" : 1
-}
+* count : 참여 인원 수
+
+## Response Body
+    {
+        "status" : 200,
+        "success" : true,
+        "message": "입장코드 생성 success",
+        "data" : {"roomID" : "123456"}
+    }
