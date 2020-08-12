@@ -27,10 +27,19 @@
 * count : 참여 인원 수
 
 ## Response Body
-👍 success
+**success**
+
     {
         "status" : 200,
         "success" : true,
         "message": "입장코드 생성 success",
         "data" : {"roomID" : "123456"}
     }
+
+fail
+    {
+        "status" : 400,
+        "success" : false,
+        "message": "입장코드 생성 fail"
+    }
+    
