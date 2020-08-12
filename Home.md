@@ -15,15 +15,15 @@
 
 ***
 
-**{
+{
     "Content-Type" : "application/json"
-}**
+}
 
 ## Request body
 
 ***
 
-**{
+{
     "check_name" : "test",
     "flag" : 1
-}**
+}
