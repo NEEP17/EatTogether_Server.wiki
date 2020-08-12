@@ -36,7 +36,8 @@
         "data" : {"roomID" : "123456"}
     }
 
-fail
+**fail**
+
     {
         "status" : 400,
         "success" : false,
