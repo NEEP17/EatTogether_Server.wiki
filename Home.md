@@ -27,3 +27,5 @@
 - [선호도에 따른 음식 리스트 생성](https://github.com/NEEP17/EatTogether_Server/wiki/%EC%84%A0%ED%98%B8%EB%8F%84%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%9D%8C%EC%8B%9D%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
 
 - [감정분석](https://github.com/NEEP17/EatTogether_Server/wiki/%EA%B0%90%EC%A0%95%EB%B6%84%EC%84%9D)
+
+- [랭킹리스트 생성](https://github.com/NEEP17/EatTogether_Server/wiki/%EB%9E%AD%ED%82%B9%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
