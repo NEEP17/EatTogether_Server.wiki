@@ -29,3 +29,5 @@
 - [감정분석](https://github.com/NEEP17/EatTogether_Server/wiki/%EA%B0%90%EC%A0%95%EB%B6%84%EC%84%9D)
 
 - [랭킹리스트 생성](https://github.com/NEEP17/EatTogether_Server/wiki/%EB%9E%AD%ED%82%B9%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
+
+- [대기 페이지](https://github.com/NEEP17/EatTogether_Server/wiki/%EB%8C%80%EA%B8%B0-%ED%8E%98%EC%9D%B4%EC%A7%80)
