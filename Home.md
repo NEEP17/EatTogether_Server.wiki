@@ -18,7 +18,7 @@
       <td>POST</td>
   </tr>
   <tr>
-      <td><a href="https://github.com/NEEP17/EatTogether_Server/wiki/%EC%9E%85%EC%9E%A5%EC%BD%94%EB%93%9C-%EC%83%9D%EC%84%B1">차트 데이터 전송</a></td>
+      <td><a href="https://github.com/NEEP17/EatTogether_Server/wiki/%EC%B0%A8%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1">입장코드 생성</a></td>
       <td>chart 데이터 전송</td>
       <td>/room/chartdata</td>
       <td>POST</td>
